@@ -6,7 +6,6 @@
 <li>🌱 Currently learning **AI-assisted Test Case Generation, AI-powered Automation Frameworks, and MCP Integration**.</li>
 <li>🤖 Exploring the possibilities of **GitHub Copilot and AI-driven Quality Engineering**.</li>
 </ul>
----
 
 ## 🛠️ Tech Stack & Skills
 
