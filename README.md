@@ -1,11 +1,11 @@
 <h1>👋 Hi, I'm Alex Rinoto</h1>
-
-🎓 Computer Engineering graduate from St. Joseph’s Institute of Technology
-🧪 Experienced in building and executing automated tests using **Playwright, TypeScript, and JavaScript**.
-🔐 Passionate about test automation, software quality, and clean code.
-🌱 Currently learning **AI-assisted Test Case Generation, AI-powered Automation Frameworks, and MCP Integration**.
-🤖 Exploring the possibilities of **GitHub Copilot and AI-driven Quality Engineering**.
-
+<ul>
+<li>🎓 Computer Engineering graduate from St. Joseph’s Institute of Technology</li>
+<li>🧪 Experienced in building and executing automated tests using **Playwright, TypeScript, and JavaScript**.</li>
+<li>🔐 Passionate about test automation, software quality, and clean code.</li>
+<li>🌱 Currently learning **AI-assisted Test Case Generation, AI-powered Automation Frameworks, and MCP Integration**.</li>
+<li>🤖 Exploring the possibilities of **GitHub Copilot and AI-driven Quality Engineering**.</li>
+</ul>
 ---
 
 ## 🛠️ Tech Stack & Skills
